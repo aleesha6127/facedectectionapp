@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>YOLO Object Detection</title>
+</head>
+<body>
+    <h2>Upload an Image for YOLO Detection</h2>
+
+    <form action="/detect" method="POST" enctype="multipart/form-data">
+        <input type="file" name="image" required>
+        <button type="submit">Detect</button>
+    </form>
+
+    <br><br>
+
+    <!-- New live detection link -->
+    <a href="/live">Start Live Detection</a>
+
+</body>
+</html>
